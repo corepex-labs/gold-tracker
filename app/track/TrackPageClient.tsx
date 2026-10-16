@@ -60,7 +60,7 @@ export default function TrackPageClient() {
   }
 
   return (
-    <div className="mx-auto max-w-2xl px-6 py-16 md:py-24">
+    <div className="mx-auto w-full max-w-2xl px-6 py-8 sm:py-16">
       <p className="eyebrow mb-3 text-center">Track Shipment</p>
       <h1 className="text-center font-display text-4xl text-ivory md:text-5xl">
         Where&apos;s your gold?
@@ -70,11 +70,11 @@ export default function TrackPageClient() {
         current status, route and estimated arrival.
       </p>
 
-      <div className="mt-10">
+      <div className="mt-8 sm:mt-10">
         <TrackForm initialValue={numberFromUrl} onSubmit={handleSubmit} />
       </div>
 
-      <div className="mt-12">
+      <div className="mt-8 sm:mt-12">
         {state.status === "loading" && (
           <div className="mx-auto max-w-2xl animate-pulse rounded-sm border border-line bg-panel p-8">
             <div className="h-3 w-32 rounded bg-line" />

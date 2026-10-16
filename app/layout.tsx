@@ -27,6 +27,13 @@ export const metadata: Metadata = {
   title: "Imperial Transit — Gold Shipment Tracking",
   description:
     "Track precious metal shipments in transit, from refinery or mine to vault, with real-time status and estimated arrival.",
+  viewport: {
+    width: "device-width",
+    initialScale: 1,
+    maximumScale: 1,
+    userScalable: false,
+    viewportFit: "cover",
+  },
 };
 
 export default function RootLayout({
@@ -36,7 +43,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${fraunces.variable} ${inter.variable} ${plexMono.variable}`}>
-      <body className="flex min-h-screen flex-col">
+      <body className="flex min-h-dvh flex-col">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
