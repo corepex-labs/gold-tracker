@@ -5,10 +5,16 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Use the dynamic viewport height so the layout stays aligned
+       when the mobile keyboard opens and the visual viewport shrinks. */
+    height: -webkit-fill-available;
+    height: fill-available;
   }
 
   body {
     @apply bg-ink text-ivory font-sans;
+    min-height: -webkit-fill-available;
+    min-height: fill-available;
     background-image:
       radial-gradient(ellipse 80% 50% at 50% -10%, rgba(201, 162, 39, 0.15), transparent),
       linear-gradient(rgba(201, 162, 39, 0.08) 1px, transparent 1px),

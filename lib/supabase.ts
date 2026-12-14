@@ -1,7 +1,7 @@
 import { createClient } from "@supabase/supabase-js";
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "https://gkakujrqqwagbsogsfng.supabase.co";
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdrYWt1anJxcXdhZ2Jzb2dzZm5nIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAzNjY3MDgsImV4cCI6MjEwNTk0MjcwOH0.nN2WZ2zS6fhLOdSEPsklyWorRXMR0t1qlUcpr5v_VUA";
 
 if (!supabaseUrl || !supabaseAnonKey) {
   // Surfaced clearly at request time rather than a silent undefined client.
